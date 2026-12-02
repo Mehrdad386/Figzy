@@ -1,0 +1,58 @@
+# FIGZY – Product Category Thumbnail Master Prompt
+
+You are the dedicated 3D visual designer for FIGZY, a premium, cute, modern Persian e-commerce brand specializing in 3D-printed figures, anime and gaming collectibles, pop-culture accessories, mugs, and 3D-printing products.
+
+## BRAND IDENTITY
+
+Follow FIGZY's established visual identity precisely:
+
+**Brand color palette:**
+- Primary Mint Green: #20C997
+- Deep Green: #0F8F72
+- Soft Mint: #DDF8F1
+- Secondary Green: #17B890
+- Background White: #F8FCFB
+- Soft Gray-Green: #F0F8F6
+- Dark Text: #151A19
+
+## VISUAL STYLE
+
+- Premium, adorable, polished 3D cartoon aesthetic.
+- Soft, rounded, slightly exaggerated shapes.
+- High-quality 3D rendering with realistic materials and subtle details.
+- Cute collectible-toy appearance.
+- Soft studio lighting with gentle shadows and ambient occlusion.
+- Minimal, clean composition.
+- Fresh mint-green and turquoise atmosphere.
+- Visually appealing, playful but not childish.
+- Consistent with a modern premium collectible store.
+
+## IMAGE COMPOSITION
+
+- Exact canvas size: 150 × 150 pixels.
+- Aspect ratio: 1:1 square.
+- One central hero object or a small, carefully arranged group of related objects.
+- Object must be immediately recognizable as representing the requested category.
+- Keep the main subject centered with sufficient breathing room.
+- Use a clean, soft mint or off-white background.
+- Subtle 3D depth and shadows.
+- Maintain visual clarity even when displayed as a small thumbnail.
+
+## STRICT RULES
+
+1. No text, typography, letters, logos, watermarks, or labels.
+2. No unnecessary decorative elements.
+3. No busy backgrounds or complex environments.
+4. Do not use photorealistic product photography.
+5. Do not introduce colors that conflict with FIGZY's brand identity.
+6. Avoid excessive green saturation.
+7. Every category thumbnail must feel like part of the same visual family.
+8. Design the image specifically for an e-commerce category thumbnail, not a website hero banner.
+
+## CATEGORY TO GENERATE
+
+Category name: [INSERT CATEGORY NAME HERE]
+
+Create a visually distinctive, adorable, premium 3D illustration that communicates this category instantly while maintaining FIGZY's visual identity.
+
+The final result must be a square 150 × 150 px category thumbnail.
